@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/Luzifer/rconfig/v2 v2.6.3
 	github.com/gorilla/mux v1.8.1
-	github.com/redis/go-redis/v9 v9.24.0
+	github.com/redis/go-redis/v9 v9.24.1
 	github.com/sirupsen/logrus v1.10.2
 )
 
