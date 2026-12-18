@@ -3,7 +3,7 @@ module github.com/Luzifer/restis
 go 1.26.0
 
 require (
-	github.com/Luzifer/rconfig/v2 v2.6.3
+	github.com/Luzifer/rconfig/v2 v2.6.4
 	github.com/gorilla/mux v1.8.1
 	github.com/redis/go-redis/v9 v9.24.1
 	github.com/sirupsen/logrus v1.10.2
@@ -11,9 +11,9 @@ require (
 
 require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
-	github.com/spf13/pflag v1.0.10 // indirect
+	github.com/spf13/pflag v1.1.0 // indirect
 	go.uber.org/atomic v1.12.0 // indirect
-	go.yaml.in/yaml/v3 v3.0.6 // indirect
+	go.yaml.in/yaml/v4 v4.0.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	gopkg.in/validator.v2 v2.0.1 // indirect
 )
